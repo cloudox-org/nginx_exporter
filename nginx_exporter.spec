@@ -4,8 +4,8 @@
 
 Name: nginx_exporter
 Version: 1.5.3
-Release: 1%{?dist}
-Summary: NGINX Prometheus Exporter for NGINX and NGINX Plus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for NGINX and NGINX Plus metrics
 License: ASL 2.0
 URL:     https://github.com/nginxinc/nginx-prometheus-exporter
 
@@ -55,7 +55,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Sep 22 2026 Ivan Garcia
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.3-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Tue Sep 22 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.3-1
 - Bump version to 1.5.3
-* Thu Apr 15 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.1
+* Wed Apr 15 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.1-1
 - Initial packaging for the 1.5.1 branch
