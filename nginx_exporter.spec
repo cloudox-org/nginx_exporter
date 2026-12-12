@@ -3,8 +3,8 @@
 %global group prometheus
 
 Name: nginx_exporter
-Version: 1.5.3
-Release: 2%{?dist}
+Version: 1.5.4
+Release: 1%{?dist}
 Summary: Prometheus exporter for NGINX and NGINX Plus metrics
 License: ASL 2.0
 URL:     https://github.com/nginxinc/nginx-prometheus-exporter
@@ -55,6 +55,9 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Sat Dec 12 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.4-1
+- Update to 1.5.4
+- [BUGFIX] Fix release image tags and snapshot version in release images. #1402
 * Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.5.3-2
 - Publish RPMs as GitHub release assets instead of copying them over SSH
 - Fix spec typos and normalize summary/changelog
